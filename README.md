@@ -1,3 +1,5 @@
+> **Release note, 16 December 2026.** The corrected LICENSE covers the original code under MIT and the author’s text and derived data under CC BY-SA 4.0 where the author holds the rights. The Hull Domesday notice in the original archive was unrelated. See LICENSE for separate source terms. See [LICENCES.md](LICENCES.md) for component terms. The methods below describe the original study.
+
 # Governing on the move: where England's kings slept
 
 Medieval English government travelled with the king. This study turns four public-domain printed itineraries into day-by-day data and maps: King John (1199 to 1216, from T. D. Hardy 1835), Edward I (1272 to 1307, from Henry Gough 1900), a sample of dated stays of Henry II (1154 to 1189, from R. W. Eyton 1878) and the 1561 progress of Elizabeth I with the stops of her other progresses (from John Nichols 1823).
