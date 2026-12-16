@@ -20,12 +20,14 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-This licence covers the code in code/ and the page scripts. The derived data in
-data/ and the text of the page are released under CC BY-NC-SA 4.0 (see README.md),
-because they include Hull Domesday Project figures (CC BY-NC-SA). Market and fair
-variables are derived from Samantha Letters, Online Gazetteer of Markets and Fairs
-in England and Wales to 1516 (Centre for Metropolitan History), which is copyright;
-no text from the Gazetteer is included, and it must be acknowledged as set out in
-README.md. Contains OS data © Crown copyright and database right 2026 (OS Open
-Names, OS Open Rivers) and ONS data, Open Government Licence v3.0. Roman roads:
-Itiner-e (CC BY 4.0).
+The MIT licence above covers the author’s original software.
+
+Itineraries and geographic sources
+
+The study uses the itinerary editions and geographic sources identified in its source list. Wikipedia material carries CC BY-SA 4.0. OS and GeoNames credits apply separately.
+
+As stated in README.md, the author’s original text and derived data are CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) where the author holds the relevant rights. Third-party material, including separately licensed database components, retains its own terms.
+
+https://foundation.wikimedia.org/wiki/Policy%3ATerms_of_Use/en
+
+See README.md for source-specific credits and citations.
